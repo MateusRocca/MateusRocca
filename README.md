@@ -45,10 +45,9 @@ Graduado em **Análise e Desenvolvimento de Sistemas**, atuando como especialist
 
 ---
 
-### 📫 Conecte-se comigo
+## Conecte-se comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateusrocca)
 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateusrocca)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.mateusrocca.com.br/)
 
